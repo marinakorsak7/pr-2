@@ -85,3 +85,5 @@ node task/index.js --verbose
 Report mode:
 
 node task/index.js --report-backups --verbose
+
+This project includes all tasks from 1 to 5.
